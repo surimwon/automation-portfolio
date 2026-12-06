@@ -1,0 +1,105 @@
+{
+  "data_type": "synthetic",
+  "as_of_unix_utc": 1796169600,
+  "thresholds": {
+    "ingest_grace_seconds": 900,
+    "open_age_seconds": 86400
+  },
+  "definitions": "Age from intake creation; elapsed hours, not business-day SLA. Missing means unmatched beyond grace; not confirmed data loss.",
+  "missing": [
+    {
+      "id": "REQ-0004",
+      "category": "billing",
+      "age_seconds": 10800
+    }
+  ],
+  "unassigned": [
+    {
+      "id": "REQ-0003",
+      "category": "other",
+      "state": "review",
+      "age_seconds": 100800
+    },
+    {
+      "id": "REQ-0006",
+      "category": "other",
+      "state": "review",
+      "age_seconds": 3600
+    }
+  ],
+  "delayed": [
+    {
+      "id": "REQ-0001",
+      "owner": "agent-a",
+      "state": "assigned",
+      "age_seconds": 108000
+    },
+    {
+      "id": "REQ-0003",
+      "owner": null,
+      "state": "review",
+      "age_seconds": 100800
+    }
+  ],
+  "failures": [
+    {
+      "channel": "teams",
+      "state": "failed",
+      "count": 2,
+      "attempts": 2
+    }
+  ],
+  "counts": {
+    "intake": 6,
+    "tickets": 5,
+    "audit": 7,
+    "outbox": 3
+  },
+  "tickets": [
+    {
+      "id": "REQ-0001",
+      "owner": "agent-a",
+      "state": "assigned",
+      "updated_at": 1796061600,
+      "version": 1,
+      "category": "billing",
+      "created_at": 1796061600
+    },
+    {
+      "id": "REQ-0002",
+      "owner": "agent-b",
+      "state": "assigned",
+      "updated_at": 1796162400,
+      "version": 1,
+      "category": "technical",
+      "created_at": 1796162400
+    },
+    {
+      "id": "REQ-0003",
+      "owner": null,
+      "state": "review",
+      "updated_at": 1796068800,
+      "version": 1,
+      "category": "other",
+      "created_at": 1796068800
+    },
+    {
+      "id": "REQ-0005",
+      "owner": "agent-b",
+      "state": "done",
+      "updated_at": 1796169600,
+      "version": 3,
+      "category": "technical",
+      "created_at": 1796025600
+    },
+    {
+      "id": "REQ-0006",
+      "owner": null,
+      "state": "review",
+      "updated_at": 1796166000,
+      "version": 1,
+      "category": "other",
+      "created_at": 1796166000
+    }
+  ]
+}

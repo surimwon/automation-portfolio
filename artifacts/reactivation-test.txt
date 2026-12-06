@@ -1,0 +1,1 @@
+PASS: eligible user only, no duplicates; current paid, no consent, wrong country, failed/refunded/no/future payments excluded.

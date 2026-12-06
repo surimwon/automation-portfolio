@@ -1,0 +1,26 @@
+test_initialize_required (test_ops.MCPTests.test_initialize_required) ... ok
+test_real_stdio_tool_roundtrip (test_ops.MCPTests.test_real_stdio_tool_roundtrip) ... ok
+test_sql_and_file_arguments_not_accepted (test_ops.MCPTests.test_sql_and_file_arguments_not_accepted) ... ok
+test_unknown_tool_rejected (test_ops.MCPTests.test_unknown_tool_rejected) ... ok
+test_completed_tickets_not_delayed (test_ops.OperationsTests.test_completed_tickets_not_delayed) ... ok
+test_duplicate_intake_is_idempotent (test_ops.OperationsTests.test_duplicate_intake_is_idempotent) ... ok
+test_empty_dataset (test_ops.OperationsTests.test_empty_dataset) ... ok
+test_failure_keeps_ticket_and_retries (test_ops.OperationsTests.test_failure_keeps_ticket_and_retries) ... ok
+test_fixture_expected_ids_and_counts (test_ops.OperationsTests.test_fixture_expected_ids_and_counts) ... ok
+test_invalid_id_rejected (test_ops.OperationsTests.test_invalid_id_rejected) ... ok
+test_invalid_state_jump_rejected (test_ops.OperationsTests.test_invalid_state_jump_rejected) ... ok
+test_outbox_failure_rolls_back_transfer (test_ops.OperationsTests.test_outbox_failure_rolls_back_transfer) ... ok
+test_reconciliation_and_grace (test_ops.OperationsTests.test_reconciliation_and_grace) ... ok
+test_retry_does_not_duplicate_ticket_or_notification (test_ops.OperationsTests.test_retry_does_not_duplicate_ticket_or_notification) ... ok
+test_retry_limit_is_visible_not_silent (test_ops.OperationsTests.test_retry_limit_is_visible_not_silent) ... ok
+test_routing_and_channel (test_ops.OperationsTests.test_routing_and_channel) ... ok
+test_same_id_different_payload_rejected (test_ops.OperationsTests.test_same_id_different_payload_rejected) ... ok
+test_stale_update_is_rejected_without_new_notification (test_ops.OperationsTests.test_stale_update_is_rejected_without_new_notification) ... ok
+test_transfer_records_actor_and_before_after (test_ops.OperationsTests.test_transfer_records_actor_and_before_after) ... ok
+test_unauthorized_transfer_rejected (test_ops.OperationsTests.test_unauthorized_transfer_rejected) ... ok
+test_uncertain_request_is_preserved_for_review (test_ops.OperationsTests.test_uncertain_request_is_preserved_for_review) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.463s
+
+OK

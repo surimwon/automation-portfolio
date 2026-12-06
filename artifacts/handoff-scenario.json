@@ -1,0 +1,38 @@
+{
+  "data_type": "synthetic",
+  "before": {
+    "id": "REQ-0001",
+    "owner": "agent-a",
+    "state": "assigned",
+    "updated_at": 1796061600,
+    "version": 1
+  },
+  "after": {
+    "id": "REQ-0001",
+    "owner": "agent-b",
+    "state": "assigned",
+    "updated_at": 1796169600,
+    "version": 2
+  },
+  "audit": [
+    {
+      "seq": 1,
+      "ticket_id": "REQ-0001",
+      "actor": "system",
+      "action": "create",
+      "before_value": null,
+      "after_value": "agent-a",
+      "at": 1796061600
+    },
+    {
+      "seq": 8,
+      "ticket_id": "REQ-0001",
+      "actor": "agent-a",
+      "action": "transfer",
+      "before_value": "agent-a",
+      "after_value": "agent-b",
+      "at": 1796169600
+    }
+  ],
+  "notification_recovery": []
+}

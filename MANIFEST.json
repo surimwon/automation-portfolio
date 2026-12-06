@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-06",
+  "scope": "public synthetic portfolio reproduction",
+  "sha256": {
+    ".gitignore": "371f9f6f50630a416f8d1c15cb84712dcaad0c77123e744a5a904d354a97281d",
+    "artifacts/handoff-scenario.json": "f2430ed8056f2ae45e21ba4644e32c167b938f565a86dd284e8f7bb7f5149a85",
+    "artifacts/mcp-transcript.json": "2caeee2041081463f8c8c137c56f09c53764740c3eca198dd5e13fa27c803a9d",
+    "artifacts/reactivation-test.txt": "b382449c5aac231f2d7493a92a5a7f06eafd8c7696c3b9b29f0546f9a4d538d6",
+    "artifacts/README.md": "9ad3b0f64381b7e421d2306234ad2587e220f6a6d49bcbdac4491d085111feca",
+    "artifacts/report.json": "97178184bc9c7c205bec32148c2027bc3d8921581c2f7de150e1ca79fed3da1a",
+    "artifacts/test-results.txt": "0405cb2078eaf8b063a9cf2f80fbceb5f5414c8dc70815ba4d7ee521fc62a359",
+    "build.py": "becdf44cfb2782d98a82c726e9dbe56c79a9e69620c52bfb0359b50fafa2c158",
+    "DECISIONS.md": "61e9cc02ceb6239425f1d6ed449954dcf7d06a3b1e5e374a8a8301d1fef673f8",
+    "mcp_server.py": "6525ece606460669e5d10833b0bb95a52d4529b21b1d6781c7234b3792586bf5",
+    "ops.py": "3a39551d1721addd4f6ef6b3ad0caa6c03a103c1b399c863f44522df826ae60a",
+    "portfolio.html": "f1b3bcd9b55240c34bd5ccf6a146b0a988e106038773bb1b53cad18966150000",
+    "PORTFOLIO.md": "12b2b1a5435f9270f94a918854ee1a8ab3b50ea105d18225143a081f65f07fc8",
+    "reactivation-sql/fixtures.sql": "c579765a72d85ba8b6821a7690118ada52c5926b7641efe38caf6a9ec2e1ffde",
+    "reactivation-sql/query.sql": "bbc734b5893617a9d960678bdd27f6e13dc6afb16bce58d4a252c93df4bf430c",
+    "reactivation-sql/verify.py": "0525a1e2721b9c2ffda5c2dfde37ae6babf2f9114aacf5154c935107a22a1ac5",
+    "README.md": "aea079a2ae338a5117dd246d24c9071135f9afa89e03e1bec4f133bb52bc8b17",
+    "sql/delayed.sql": "9bb306fedab9445b60bf1764f707b1197a0609034950c940f2a51b16369f7af7",
+    "sql/failures.sql": "0673d13b919ac4b670ab89a9b67664122d3584b206a10c4f6a10dce30af799db",
+    "sql/missing.sql": "0d056f28b6c9d4efcbcf732502726e1423cd10f7f1f22337771da86414db1e71",
+    "sql/schema.sql": "4255037da18fa2546b7d6523acc28b4104ed4a662e45cfc2c67886a2b5ef8f5d",
+    "sql/unassigned.sql": "d5daa4709c20927201f4176a944ec7bd923907e6b06a38403fdc1ff93fdacfbc",
+    "test_ops.py": "26e4651164a56141e7c8dbc31c90591839f14f0b3bdff9985b0e97dc875c3545"
+  }
+}

@@ -1,0 +1,91 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>원수림 — 운영 자동화 포트폴리오</title><style>
+    :root{--ink:#172b35;--muted:#51646c;--teal:#096f65;--paper:#f5f4ef;--line:#dbe2df}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;line-height:1.85}a{color:var(--teal)}nav{max-width:1120px;margin:auto;padding:22px 28px;display:flex;justify-content:space-between;font-size:13px;gap:15px}nav strong{letter-spacing:2px}main{max-width:1120px;margin:auto;padding:0 28px 60px}.hero{background:#123c40;color:white;padding:58px;border-radius:24px;margin-bottom:24px}.eyebrow{font-size:12px;letter-spacing:2px;color:#9edbd0}h1{font-size:clamp(32px,4vw,52px);line-height:1.35;letter-spacing:-2px;max-width:850px;margin:20px 0 25px}.hero p{max-width:700px;color:#d1e6e2}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}.tags span{border:1px solid #578381;border-radius:40px;padding:5px 15px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.card{background:white;border:1px solid var(--line);padding:24px;border-radius:16px}.card b{display:block;font-size:30px;color:var(--teal)}.card small{color:var(--muted)}section{background:white;border:1px solid var(--line);border-radius:18px;padding:32px 42px;margin:20px 0;scroll-margin-top:20px}h2{font-size:25px;letter-spacing:-.8px;line-height:1.5;margin:0 0 24px;padding-bottom:16px;border-bottom:1px solid var(--line)}h3{font-size:18px;margin:26px 0 10px}p,li{font-size:15px}p{margin:14px 0}aside{background:#e8f2ef;border-left:3px solid var(--teal);padding:16px 20px;font-size:13px;border-radius:0 8px 8px 0;margin:24px 0}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:24px 0}.flow div{background:#edf4f1;border-top:3px solid var(--teal);padding:18px 12px;font-size:14px}.flow small{display:block;color:var(--muted);font-size:11px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpis div{padding:16px;background:#f1f5f3;border-radius:10px}.kpis b{font-size:30px;display:block}.kpis small{font-size:12px;color:var(--muted)}table{width:100%;border-collapse:collapse;font-size:13px;margin-top:20px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:13px 10px}th{color:var(--muted);background:#f7f9f8}.table-wrap{overflow:auto}pre{overflow:auto;background:#102c32;color:#dcece8;padding:22px;border-radius:10px;font-size:12px;line-height:1.8}code{font-family:Consolas,monospace;font-size:.94em}details{margin:18px 0}summary{cursor:pointer;color:var(--teal);font-weight:bold}footer{font-size:12px;color:var(--muted);padding:20px 0}.caption{font-size:12px;color:var(--muted)}.proof{display:grid;grid-template-columns:1fr 1fr;gap:22px}.proof>div{min-width:0}.ok{color:var(--teal);font-weight:bold}@media(max-width:720px){main{padding:0 14px 30px}.hero{padding:30px 24px}section{padding:25px 22px}.grid,.proof{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr}.flow div{padding:10px}h2{font-size:22px}nav{padding:16px}.hero h1{letter-spacing:-1px}}@media print{body{background:white}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid;margin:12px 0;padding:20px;border:0;border-top:1px solid var(--line)}nav{display:none}details{display:block}.grid{break-inside:avoid}h1{font-size:36px}main{padding:0}.hero{padding:30px}a{color:inherit}pre{white-space:pre-wrap}}
+    </style></head><body><nav><strong>SURIM WON</strong><span>AX PORTFOLIO · 2026.12</span></nav><main>
+    <header class="hero"><div class="eyebrow">OPERATIONS AUTOMATION · CASE STUDY</div><h1>문의에 답하는 것을 넘어,<br>문의가 처리되는 구조를<br>개선했습니다.</h1><p>누가 맡고, 어디까지 처리했고, 무엇이 멈췄는지.<br>현업에서 발견한 문제를 운영 규칙과 검증 가능한 도구로 바꾸는 과정.</p><div class="tags"><span>원수림</span><span>제품 PM → AX</span><span>합성 데이터 재현</span></div></header>
+    <div class="grid"><div class="card"><small>01 · 업무 문제</small><b>배정과 이관</b><p>답변 자동화 전에 책임과 처리 흐름을 정리합니다.</p></div><div class="card"><small>02 · 시스템 관점</small><b>실패의 가시화</b><p>자동화가 실패해도 요청과 확인할 근거를 남깁니다.</p></div><div class="card"><small>03 · 검증 방식</small><b>실행 가능한 증거</b><p>SQL · Python · MCP를 하나의 운영 문제에 연결합니다.</p></div></div>
+    <section><h2>한눈에 보는 재현 구조</h2><div class="flow"><div>01 접수 원장<small>요청 ID · 중복 방지</small></div><div>02 분류·배정<small>불확실하면 검토 대기</small></div><div>03 이관·상태<small>권한 · 버전 · 변경 기록</small></div><div>04 알림 처리<small>모의 발송 · 제한된 재시도</small></div><div>05 운영 점검<small>SQL 집계 → MCP 조회</small></div></div><aside>회사 시스템 복제본이 아닙니다. 실제 업무에서 다룬 문제를 Python·SQLite의 독립 예제로 재구성했습니다. 회사 정보와 외부 통신이 없습니다.</aside></section>
+    <section id="demo"><h2>실행 화면 · 가상 운영 현황</h2><p class="caption">고정 기준: 2026-12-02 00:00 UTC · 합성 요청 6건 · 아래는 실행 결과의 정적 스냅샷입니다.</p>
+    <div class="kpis"><div><small>접수 원장 / 티켓</small><b>6 / 5</b></div><div><small>생성 누락 후보</small><b>1</b></div><div><small>미할당 요청</small><b>2</b></div><div><small>24시간 경과 미완료</small><b>2</b></div></div><div class="table-wrap"><table><thead><tr><th>요청</th><th>유형</th><th>담당자</th><th>처리 상태</th></tr></thead><tbody><tr><td>REQ-0001</td><td>billing</td><td>agent-a</td><td>assigned</td></tr><tr><td>REQ-0002</td><td>technical</td><td>agent-b</td><td>assigned</td></tr><tr><td>REQ-0003</td><td>other</td><td>미할당</td><td>review</td></tr><tr><td>REQ-0005</td><td>technical</td><td>agent-b</td><td>done</td></tr><tr><td>REQ-0006</td><td>other</td><td>미할당</td><td>review</td></tr></tbody></table></div><p class="caption">REQ-0004는 원장에만 있어 티켓 목록에 표시되지 않습니다. 아래 대조 쿼리가 해당 ID를 찾습니다. 미할당과 지연은 중복될 수 있습니다.</p>
+    <div class="proof"><div><h3>SQL · 접수와 처리 대조</h3><pre>-- 접수 원장과 처리 테이블을 대조한다. 유예 시간 이내는 누락 후보에서 제외.
+-- Parameters: :now (Unix UTC seconds), :grace (seconds).
+SELECT i.id, i.category, :now - i.created_at AS age_seconds
+FROM intake AS i LEFT JOIN tickets AS t ON t.id = i.id
+WHERE t.id IS NULL AND i.created_at &lt;= :now - :grace
+ORDER BY i.created_at, i.id;
+</pre><p class="ok">결과: REQ-0004 · 접수 후 10,800초</p></div><div><h3>이관 시나리오 · 실행 결과</h3><p>REQ-0001 · agent-a → agent-b</p><ul><li>수정 버전 1 → 2</li><li>변경 전후 담당자와 실행 주체 기록</li><li>새 담당자의 Teams 모의 알림 생성</li><li>재시도 후 발송 실패 목록 0건</li></ul><p class="caption">외부로 발송하지 않는 모의 시나리오입니다. 기존 회사의 발송 성공률을 의미하지 않습니다.</p></div></div></section>
+    <section><h2>검증 결과 · 21개 테스트 통과</h2><p>중복·이관 권한·동시 수정 충돌·알림 실패와 복구·누락 대조를 확인했습니다. MCP는 별도 프로세스를 실제로 실행해 초기화와 도구 호출의 왕복을 검사했습니다.</p><details><summary>전체 테스트 결과 보기</summary><pre>test_initialize_required (test_ops.MCPTests.test_initialize_required) ... ok
+test_real_stdio_tool_roundtrip (test_ops.MCPTests.test_real_stdio_tool_roundtrip) ... ok
+test_sql_and_file_arguments_not_accepted (test_ops.MCPTests.test_sql_and_file_arguments_not_accepted) ... ok
+test_unknown_tool_rejected (test_ops.MCPTests.test_unknown_tool_rejected) ... ok
+test_completed_tickets_not_delayed (test_ops.OperationsTests.test_completed_tickets_not_delayed) ... ok
+test_duplicate_intake_is_idempotent (test_ops.OperationsTests.test_duplicate_intake_is_idempotent) ... ok
+test_empty_dataset (test_ops.OperationsTests.test_empty_dataset) ... ok
+test_failure_keeps_ticket_and_retries (test_ops.OperationsTests.test_failure_keeps_ticket_and_retries) ... ok
+test_fixture_expected_ids_and_counts (test_ops.OperationsTests.test_fixture_expected_ids_and_counts) ... ok
+test_invalid_id_rejected (test_ops.OperationsTests.test_invalid_id_rejected) ... ok
+test_invalid_state_jump_rejected (test_ops.OperationsTests.test_invalid_state_jump_rejected) ... ok
+test_outbox_failure_rolls_back_transfer (test_ops.OperationsTests.test_outbox_failure_rolls_back_transfer) ... ok
+test_reconciliation_and_grace (test_ops.OperationsTests.test_reconciliation_and_grace) ... ok
+test_retry_does_not_duplicate_ticket_or_notification (test_ops.OperationsTests.test_retry_does_not_duplicate_ticket_or_notification) ... ok
+test_retry_limit_is_visible_not_silent (test_ops.OperationsTests.test_retry_limit_is_visible_not_silent) ... ok
+test_routing_and_channel (test_ops.OperationsTests.test_routing_and_channel) ... ok
+test_same_id_different_payload_rejected (test_ops.OperationsTests.test_same_id_different_payload_rejected) ... ok
+test_stale_update_is_rejected_without_new_notification (test_ops.OperationsTests.test_stale_update_is_rejected_without_new_notification) ... ok
+test_transfer_records_actor_and_before_after (test_ops.OperationsTests.test_transfer_records_actor_and_before_after) ... ok
+test_unauthorized_transfer_rejected (test_ops.OperationsTests.test_unauthorized_transfer_rejected) ... ok
+test_uncertain_request_is_preserved_for_review (test_ops.OperationsTests.test_uncertain_request_is_preserved_for_review) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.463s
+
+OK
+</pre></details><p class="caption">단위·통합 테스트 결과입니다. 실환경 부하·실제 인증·메일 수신·Claude 앱 연결은 검증 범위 밖입니다.</p></section>
+    <p><strong>원수림 | 제품 PM에서 운영 자동화로</strong></p>
+<p>AI SaaS 제품의 기획과 고객 대응을 함께 맡으면서, 반복해서 발생하는 문의뿐 아니라 문의를 처리하는 과정 자체의 문제를 발견했습니다. 저는 문제가 반복되면 원인을 파고들고, 담당자가 덜 헤매는 방식으로 바꾸는 과정을 좋아합니다. 문의 대응을 맡은 것이 시작이었지만, 워크플로우와 운영 도구를 개선하는 일로 범위를 넓혔습니다.</p>
+<aside>실제 업무 경험을 설명하되, 화면과 데이터·코드는 외부 제공을 위해 새로 만든 재현물입니다. 회사 시스템의 원본 화면과 고객 데이터는 포함하지 않았습니다.</aside>
+<section id="section-0"><h2>01. 출발점 — 답변 속도만의 문제가 아니었습니다</h2>
+<p>제품 PM으로 일하며 B2B 고객 요구사항을 개발 범위·정책·화면으로 구체화하고, 글로벌 SaaS의 구독·결제·이용 흐름을 기획했습니다. 고객 문의에도 직접 대응했습니다. 그 과정에서 문의 내용만큼 중요한 것이 <strong>접수 이후의 책임과 상태를 명확히 하는 일</strong>이라는 점을 체감했습니다.</p>
+<p>유형을 잘못 선택한 문의, 담당 부서를 옮겨야 하는 문의, 처리 여부를 따로 확인해야 하는 문의는 답변 템플릿만으로 해결되지 않았습니다. 사람마다 메일과 Teams 중 선호하는 채널도 달랐습니다. 그래서 다음 네 가지를 운영 설계의 기준으로 삼았습니다.</p>
+<ul>
+<li>어떤 기준으로 담당자를 배정할 것인가.</li>
+<li>잘못 배정되었을 때 얼마나 쉽게 이관할 수 있는가.</li>
+<li>처리 중인지, 멈춰 있는지 어떻게 확인할 것인가.</li>
+<li>담당자가 실제로 확인하는 채널로 어떻게 전달할 것인가.</li>
+</ul>
+</section>
+<section id="section-1"><h2>02. 제가 맡은 일 — 기존 도구의 자동화에서 자체 운영 도구까지</h2>
+<p>처음에는 HubSpot의 워크플로우·챗플로우·템플릿을 활용해 CS 업무를 정리했습니다. 지시받은 답변 업무에 그치지 않고 반복되는 불편을 개선했고, 팀 리더의 제안으로 팀에 설명하고 도입을 진행한 경험이 있습니다.</p>
+<p>이후에는 기존 툴의 기능을 설정하는 범위를 넘어, 문의를 접수하고 담당자에게 배정하며 상태를 추적하는 운영 도구를 구축하는 일을 맡았습니다. Apps Script 기반 도구와 알림을 연결하고 소규모 시범 운영까지 수행했습니다.</p>
+<p><strong>제 기여는 문제 정의, 운영 기준 결정, AI와의 구현 반복, 실제 사용 흐름 검증입니다.</strong> AI가 작성한 코드를 제 손으로 모두 작성했다고 표현하지 않습니다. 대화 데이터 수집·대시보드 연계 구현은 백엔드 개발자가 담당했습니다. 저는 필요한 데이터의 요구사항 정의·결과 검수·Claude 분석 지침·주간 보고 구성을 담당했습니다.</p>
+</section>
+<section id="section-2"><h2>03. 판단 — 무엇을 자동화하고, 무엇을 남길 것인가</h2>
+<h3>판단 A. 분류가 불확실한 요청도 사라지면 안 됩니다</h3>
+<p>담당자 자동 배정에 성공하는 정상 흐름만으로는 충분하지 않았습니다. 요청이 애매하거나 검증에 문제가 생겨도 담당자가 확인할 수 있어야 했습니다. 재현물에서는 분류가 불확실한 요청을 <code>review</code> 상태로 보존합니다. 데모의 <code>uncertain</code> 값은 가상 상황을 위한 입력이며, 실제 봇 탐지 기능을 구현한 것은 아닙니다.</p>
+<h3>판단 B. 이관은 담당자 이름을 바꾸는 것으로 끝나지 않습니다</h3>
+<p>이관 이후 누가 책임지는지, 이전 값이 무엇인지, 담당자에게 다시 알려야 하는지를 함께 다뤄야 합니다. 재현물에는 현재 담당자·관리자만 이관하도록 하는 함수 수준 권한, 변경 전후 기록, 새 담당자의 알림 채널을 넣었습니다. 동시에 수정할 때 덮어쓰지 않도록 버전 확인도 추가했습니다. 버전 확인은 이번 제출용 구현에서 보강한 설계입니다.</p>
+<h3>판단 C. 알림 실패와 요청 유실은 다른 문제입니다</h3>
+<p>메일이나 Teams 전송이 실패했다고 문의까지 사라져서는 안 됩니다. 재현물은 티켓과 발송할 알림 기록을 함께 저장하고 발송은 별도로 처리합니다. 재시도 횟수를 제한하되, 실패 기록은 계속 보이게 했습니다. 이는 요청 보존과 알림 전달을 분리하는 제출용 데모의 설계입니다.</p>
+</section>
+<section id="section-3"><h2>04. 설계 — 운영 흐름과 확인 흐름을 분리했습니다</h2>
+<p><strong>접수 원장 → 티켓 생성 → 분류·배정 → 이관·진행·완료</strong></p>
+<p>이 흐름 옆에서 <strong>발송 대기열 → 모의 발송 → 실패 기록·재시도</strong>가 동작합니다. 별도의 SQL 조회는 원장과 티켓을 대조하고 미할당·지연·발송 실패를 찾습니다. MCP 도구는 이 결과를 읽기만 합니다.</p>
+<p>실제 업무에서는 Apps Script·Sheets와 외부 접수 채널 등을 연결했습니다. 제출본은 실행 환경을 단순화하기 위해 <strong>Python·SQLite로 새롭게 구현</strong>했습니다. 원본 기술 스택과 제출용 재현 스택을 동일한 것으로 제시하지 않습니다.</p>
+</section>
+<section id="section-4"><h2>05. 검증 — 정상 처리보다 놓치기 쉬운 경우를 먼저 확인했습니다</h2>
+<p>테스트에서는 중복 접수, 같은 ID에 다른 내용 재사용, 불확실한 요청 보존, 이관 권한, 오래된 버전의 수정, 알림 기록 생성 실패 시 트랜잭션 복구, 알림 재시도 한도, 잘못된 상태 전환을 검사합니다.</p>
+<p>데이터 조회도 수치만 제시하지 않습니다. 접수 원장 6건 중 티켓은 5건인 가상 상황을 만들고, 대조 쿼리로 빠진 요청 ID를 찾아냅니다. ‘접수 후 24시간이 지난 미완료’와 ‘담당자가 없는 요청’은 서로 다른 목록으로 보여줍니다. 같은 요청이 두 목록에 들어갈 수 있으므로 합계를 고유 문제 건수로 해석하지 않습니다.</p>
+<p>MCP는 조회 전용 도구 하나로 범위를 제한했습니다. 임의 SQL·파일 경로·쓰기 요청은 받지 않습니다. 초기화와 도구 호출은 별도 프로세스를 통한 테스트로 재현합니다. 이것은 지원용 신규 데모이며 기존 회사에 배포한 MCP 서버가 아닙니다.</p>
+</section>
+<section id="section-5"><h2>06. 결과와 현재 단계 — 구축과 운영 정착을 구분합니다</h2>
+<p>기존 CS 툴의 자동화 개선을 팀에 소개하고 사용 체계를 정착시켰습니다. 이후 자체 운영 도구를 기획·구현해 소규모 시범 운영까지 수행했습니다. 자체 도구의 전사 도입 성과로 제시하지 않습니다.</p>
+<p>이 문서의 테스트 통과와 가상 요청 집계는 제출용 재현물의 검증 결과이며, 실제 사업 성과와 구분합니다.</p>
+<p>운영 전환 후에는 접수 원장 대비 티켓 생성률, 미할당 대기 시간, 이관 횟수, 알림 실패·복구 시간, 담당자의 수동 확인 시간을 확인하고 싶습니다. 먼저 기준 기간과 집계 정의를 고정한 뒤 변경 전후를 비교해야 개선의 효과를 판단할 수 있습니다.</p>
+</section>
+<section id="section-6"><h2>07. CPLB 업무에 연결되는 역량</h2>
+<p>CJ프레시웨이에서 B2B 식품 유통 플랫폼의 상품 등록·검수를 수행하며 상품 코드·용량·제조사·상품명과 전후면 이미지·영양 정보를 대조하는 수작업을 경험했습니다. 멀티캠퍼스에서는 교육 상품 등록·과정 검수를, AI SaaS PM으로는 요금제 상품 등록·결제 검수를 수행했습니다. 이는 법적 인허가 판단 경험을 의미하지 않습니다. 이후 CS 운영에서는 담당자 배정, 예외 처리, 진행 상태를 구조화했습니다. 새 업무에서도 실제 담당자의 흐름을 먼저 파악하고, 자동화할 수 있는 규칙과 사람이 판단해야 할 예외를 나누는 방식으로 접근하겠습니다.</p>
+<p>이 프로젝트는 공고의 운영 병목 개선·내부 도구·데이터 처리·AI 활용 개발 요건에 맞춰, <strong>업무 맥락을 어떻게 실행 가능한 규칙과 검증으로 바꾸는지</strong>를 보여줍니다. SQL과 Python은 구현·테스트로, MCP는 제한된 조회 도구의 실행 기록으로 확인할 수 있습니다. Tableau·Microsoft Graph API의 구현 경험은 이 자료에서 주장하지 않습니다.</p>
+</section>
+<section id="section-7"><h2>구현 및 작성 구분</h2>
+<p>본문의 실제 경험은 원수림의 업무 설명과 확인한 자료를 바탕으로 정리했습니다. 제출용 코드·합성 데이터·테스트·문서는 2026-12-02 Codex와 함께 새로 제작했습니다. 이 재현물은 지원 준비 과정의 산출물이며, 원수림이 기존 회사에서 단독 작성한 코드로 제시하지 않습니다.</p>
+</section>
+    <footer>PUBLIC PORTFOLIO · 원수림 · 합성 데이터 및 독립 재현물<br>AI 협업으로 제작한 지원 준비 산출물입니다. 실제 업무 경험과 이번 구현 범위를 본문에서 구분했습니다. 외부 폰트·분석 스크립트·네트워크 호출이 없습니다.</footer></main></body></html>
