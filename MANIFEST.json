@@ -6,7 +6,7 @@
     "CASE_STUDY.md": "4c0372bda61e48c920e548598ad3ab5966fa448d0f31d45db9d77bcab5bb48c1",
     "crm-dashboard.png": "3f3c2c8b9e2b28c2f19a4f4890d256ee7a2a3704b8236d7d1839db0726db123f",
     "index.html": "a0f4833423e466ebc02d6d12e24c58e850fb11e03b9bac9d36825c26f5380d39",
-    "README.md": "0c0ae3d8b0c6d93697c25afcc7fae5300190fad9852d30534540bc6ac647486d",
+    "README.md": "20c517013bf68a606cd27f2af897e6583ed0248047e37f191d5d9215c6cf4c40",
     "crm/demo-adapter.js": "aebf36557c334b4458c95f59e5b36eae6e5ae09a9e9482ece1a44dd4f5e656fd",
     "crm/index.html": "709527eab4d71388d46b80490bd8e3e6e1e4f8dc6d725780d7933634be6b6643",
     "crm/source-excerpts/Api.gs": "de808c265f486f7787562a87989800e86acd5790e3a53765cfa3486cb2d38776",
@@ -34,6 +34,7 @@
     "examples/python-mcp/sql/unassigned.sql": "d5daa4709c20927201f4176a944ec7bd923907e6b06a38403fdc1ff93fdacfbc",
     "examples/reactivation-sql/fixtures.sql": "c579765a72d85ba8b6821a7690118ada52c5926b7641efe38caf6a9ec2e1ffde",
     "examples/reactivation-sql/query.sql": "bbc734b5893617a9d960678bdd27f6e13dc6afb16bce58d4a252c93df4bf430c",
-    "examples/reactivation-sql/verify.py": "0525a1e2721b9c2ffda5c2dfde37ae6babf2f9114aacf5154c935107a22a1ac5"
+    "examples/reactivation-sql/verify.py": "0525a1e2721b9c2ffda5c2dfde37ae6babf2f9114aacf5154c935107a22a1ac5",
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
 }
